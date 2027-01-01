@@ -1,0 +1,7 @@
+{
+  "popis": "Náhledy pro karty v sekci O nás. Klíč je adresa velkého klipu z hero-videos.json, hodnota je začátek názvu náhledu v téhle složce (.mp4, .webm a .webp).",
+  "klipy": {
+    "https://freezers-steam-auth.jornelliseu-c7d.workers.dev/r2/hero/6b0759382100db5578379c45-mxeouvo7.mp4": "klip-1",
+    "https://freezers-steam-auth.jornelliseu-c7d.workers.dev/r2/hero/likom-cup-mybk5887.mp4": "klip-2"
+  }
+}
